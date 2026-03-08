@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mark Bayut Page</title>
+
+<style>
+body{
+background:black;
+color:lime;
+text-align:center;
+font-family:Arial;
+margin-top:120px;
+}
+
+.box{
+font-size:28px;
+padding:20px;
+border:2px solid lime;
+display:inline-block;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+SI mark bayut kung lag Ang kalaban didto pa mo palag mahina sigeg Dagan
+</div>
+
+</body>
+</html>
